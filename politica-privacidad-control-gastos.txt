@@ -1,0 +1,39 @@
+Política de Privacidad — Control de Gastos
+
+Última actualización: 13 de diciembre de 2026
+
+Gerardo Esquiu ("el Desarrollador") ha creado la aplicación móvil Control de Gastos como una aplicación gratuita con soporte publicitario. Este servicio se proporciona tal como está y está destinado a ser utilizado de esa manera.
+
+Esta página tiene como objetivo informar a los usuarios sobre nuestras políticas respecto a la recopilación, el uso y la divulgación de información personal en caso de que decidan utilizar la aplicación.
+
+1. Almacenamiento y uso de datos financieros
+La aplicación Control de Gastos está diseñada para funcionar de manera local en su dispositivo. Todos los registros de ingresos, gastos, categorías, montos y descripciones que usted ingresa se almacenan exclusivamente en la memoria interna de su dispositivo móvil. El Desarrollador no recopila, transmite, almacena en servidores externos ni tiene acceso a sus registros financieros personales.
+
+2. Exportación y respaldo de archivos
+La aplicación ofrece herramientas para exportar sus movimientos a formatos como Excel o PDF. Cuando usted utiliza esta función, los archivos se generan localmente en su dispositivo y usted decide libremente dónde guardarlos o con quién compartirlos.
+
+3. Servicios de terceros y publicidad (Google AdMob)
+Para mantener la aplicación gratuita, utilizamos servicios de publicidad proporcionados por terceros, específicamente Google AdMob. Estos proveedores pueden recopilar y procesar ciertos datos técnicos de forma automática para mostrar anuncios relevantes y medir su rendimiento, tales como:
+
+Identificador de publicidad de Android (Advertising ID).
+
+Dirección IP aproximada y datos generales de ubicación (país/ciudad).
+
+Información técnica del dispositivo (modelo, versión del sistema operativo, idioma) e interacciones con los anuncios.
+
+Puede consultar cómo Google gestiona los datos en sus servicios publicitarios en: https://policies.google.com/technologies/ads
+
+4. Permisos del dispositivo
+La aplicación puede solicitar acceso al almacenamiento del dispositivo únicamente cuando sea necesario para guardar o abrir archivos exportados por el propio usuario. No se solicitan permisos de ubicación precisa, contactos, cámara ni micrófono.
+
+5. Privacidad de menores
+Esta aplicación no está dirigida a menores de 13 años y no recopilamos de manera intencionada información personal identificable de niños.
+
+6. Seguridad y eliminación de datos
+Dado que toda la información financiera se almacena únicamente en su teléfono, usted mantiene el control total sobre ella. Puede eliminar sus datos en cualquier momento borrando los registros dentro de la aplicación, limpiando los datos de la aplicación desde los ajustes de Android o desinstalando la aplicación.
+
+7. Cambios en esta Política de Privacidad
+Podemos actualizar nuestra Política de Privacidad ocasionalmente. Se recomienda revisar esta página periódicamente para estar al tanto de cualquier cambio. Las modificaciones entran en vigencia inmediatamente después de su publicación en esta página.
+
+8. Contacto
+Si tiene alguna pregunta, duda o sugerencia sobre esta Política de Privacidad, puede comunicarse con el Desarrollador a través del correo electrónico: [soporte.apps.ar@gmail.com]
