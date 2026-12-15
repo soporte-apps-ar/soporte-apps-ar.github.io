@@ -1,0 +1,39 @@
+POLÍTICA DE PRIVACIDAD DE PEQUEPUZZLES
+
+Última actualización: 15 de diciembre de 2026
+Aplicación: Pequepuzzles (com.gesquiu.pp)
+Desarrollador: Gerardo Esquiú
+Contacto: soporte.apps.ar@gmail.com
+
+1. INFORMACIÓN GENERAL Y ENFOQUE INFANTIL
+Pequepuzzles es un juego de rompecabezas diseñado para funcionar principalmente de forma local y sin conexión a internet, pensado para un público infantil y familiar. Respetamos la privacidad de los niños y de sus familias y buscamos cumplir con las políticas para aplicaciones dirigidas a niños de Google Play y normativas de protección de datos infantiles (como COPPA).
+
+2. DATOS QUE SE ALMACENAN Y CÓMO SE USAN
+La aplicación no exige crear cuentas de usuario ni envía datos personales de los niños a servidores propios del desarrollador.
+
+- Datos de juego locales: Los perfiles creados dentro del juego, avatares, imágenes o fotos de rompecabezas locales, configuraciones, estrellas y récords se guardan localmente en el dispositivo del usuario (base de datos interna y almacenamiento de la aplicación) para que el juego funcione y conserve el progreso.
+- Respaldo automático del dispositivo (Auto Backup): Si la aplicación se instala desde Google Play y el dispositivo tiene activado el respaldo de Android, el sistema operativo puede respaldar y restaurar de forma automática los datos locales de progreso, perfiles y récords asociados a la cuenta de Google del usuario.
+- Copia de respaldo manual en el dispositivo: La aplicación puede guardar o restaurar una copia local del progreso (por ejemplo, en la carpeta de Descargas) cuando se completa un rompecabezas, se gestionan perfiles o se realiza una recuperación manual, respetando los permisos del sistema operativo.
+
+3. PERMISOS DEL DISPOSITIVO
+La aplicación solicita únicamente los permisos técnicos necesarios para sus funciones:
+
+- Acceso a red / internet: Utilizado para la carga de anuncios compatibles con políticas infantiles y funciones de red básicas del sistema.
+- Cámara (opcional): Solo si el usuario utiliza funciones de rompecabezas con cámara; el hardware de cámara se declara como no obligatorio.
+- Almacenamiento / archivos: Limitado según la versión de Android para guardar o leer copias de progreso o recursos locales sin solicitar permisos invasivos ni identificadores publicitarios sensibles.
+
+4. PUBLICIDAD (GOOGLE ADMOB)
+Pequepuzzles puede mostrar anuncios en formato banner a través de Google AdMob.
+
+- Los anuncios se configuran bajo lineamientos aptos para público infantil / general (G), aplicando tratamiento dirigido a niños (TAG_FOR_CHILD_DIRECTED_TREATMENT_TRUE) y evitando el uso del identificador de publicidad (AD_ID).
+- No se realizan seguimientos publicitarios conductuales ni perfilado de niños con fines de publicidad personalizada.
+- Puede consultar cómo Google trata los datos en servicios publicitarios en la política de privacidad de Google.
+
+5. PRIVACIDAD DE LOS NIÑOS
+No recopilamos intencionadamente información de identificación personal de niños (como nombre real completo, dirección postal, correo electrónico del menor o número de teléfono). Si usted es padre, madre o tutor y considera que se ha recopilado o almacenado información de forma indebida, puede escribirnos a soporte.apps.ar@gmail.com para recibir asistencia.
+
+6. ELIMINACIÓN DE DATOS
+Los usuarios o responsables del dispositivo pueden borrar perfiles y sus récords asociados directamente desde la aplicación, o eliminar todos los datos locales desinstalando la aplicación o borrando sus datos desde los ajustes de Android.
+
+7. CAMBIOS EN ESTA POLÍTICA
+Podemos actualizar esta Política de Privacidad cuando sea necesario para reflejar cambios en la aplicación o en los requisitos de las tiendas de aplicaciones. La fecha de Última actualización indicará la versión vigente.
