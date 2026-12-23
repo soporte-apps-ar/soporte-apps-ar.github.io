@@ -1,0 +1,42 @@
+Política de Privacidad de Control de Turnos
+
+Última actualización: 23 de diciembre de 2026
+
+Esta Política de Privacidad describe cómo la aplicación móvil Control de Turnos (identificador de paquete com.gerardoesquiu.controlturnos), desarrollada por Gerardo Esquiú, gestiona la información de los usuarios.
+
+1. Almacenamiento local y datos personales
+Control de Turnos funciona de manera local en su dispositivo. La aplicación no requiere registro de cuenta y el desarrollador no recopila, no almacena en servidores propios ni transmite los datos que usted carga en la app (como turnos, horarios, lugares de trabajo u objetivos, feriados o reportes generados).
+
+- Toda la información operativa se guarda únicamente en el almacenamiento local de su teléfono.
+- Las exportaciones y respaldos en formato PDF o JSON se generan de forma local y solo se comparten cuando usted decide hacerlo mediante las herramientas de su propio dispositivo.
+
+2. Publicidad (Google AdMob)
+Para mantener la aplicación gratuita, Control de Turnos utiliza Google AdMob (un servicio de publicidad de Google LLC) para mostrar anuncios (banners e intersticiales).
+
+AdMob puede recopilar y procesar automáticamente cierta información del dispositivo para mostrar, personalizar (según su configuración y consentimiento) y medir el rendimiento de los anuncios, así como para prevenir fraudes y tráfico inválido. Estos datos pueden incluir:
+- Identificadores de publicidad del dispositivo (como el ID de publicidad de Android).
+- Dirección IP y ubicación aproximada.
+- Información técnica del dispositivo (modelo, versión del sistema operativo, idioma) y datos de interacción con los anuncios.
+
+El tratamiento de estos datos por parte de Google se rige por su propia política de privacidad, disponible en:
+https://policies.google.com/privacy
+
+3. Permisos y servicios de terceros
+La aplicación únicamente utiliza los permisos necesarios para su funcionamiento básico (como selector de archivos del sistema para guardar o restaurar respaldos JSON y exportar PDFs, y acceso a internet para la carga de anuncios de AdMob).
+
+4. Control y eliminación de datos
+Dado que el desarrollador no almacena sus datos personales en la nube:
+- Usted puede editar o eliminar sus turnos, objetivos y configuraciones directamente dentro de la aplicación.
+- Al desinstalar la aplicación o borrar sus datos desde los ajustes de Android, toda la información almacenada localmente se elimina de forma definitiva.
+- Puede restablecer o limitar el uso de su ID de publicidad desde Ajustes de Android > Google > Anuncios.
+
+5. Privacidad de menores
+Control de Turnos es una herramienta de utilidad general y no está dirigida específicamente a menores de 13 años. El desarrollador no recopila intencionalmente información personal de menores.
+
+6. Cambios en esta política
+Esta Política de Privacidad puede actualizarse ocasionalmente para reflejar cambios en la aplicación o en los requisitos legales y de Google Play. Cualquier modificación se publicará en esta misma página con la fecha de actualización correspondiente.
+
+7. Contacto
+Si tiene dudas, consultas o sugerencias sobre esta Política de Privacidad, puede comunicarse con el desarrollador a través del siguiente correo electrónico:
+Correo electrónico: soporte.apps.ar@gmail.com
+Desarrollador: Gerardo Esquiú
